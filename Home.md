@@ -16,7 +16,7 @@ Plagiarism-Free Content: We prioritize academic integrity and ensure that all ou
 How to Pay For Assignment Help
 
 Paying for assignment help at Myassignmenthelp.expert is a simple and straightforward process. Here's how you can get started:
-Place Your Order: Visit our website at https://myassignmenthelp.expert/pay-for-assignments.html and fill out the order form with details about your assignment requirements.
+Place Your Order: Visit our website at https://myassignmenthelp.expert/ and fill out the order form with details about your assignment requirements.
 Make Payment: Once you have provided all the necessary information, you can make a secure payment through our trusted payment gateway.
 Track Progress: You can stay updated on the progress of your assignment and communicate with your assigned writer throughout the writing process.
 Receive Your Assignment: Once your assignment is complete, you will receive the final work via email. Review the content and request any revisions if needed.
